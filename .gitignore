@@ -1,0 +1,29 @@
+# General
+.DS_Store
+*.log
+*.tmp
+
+# Go
+backend-go/crow-tracker-backend.exe
+backend-go/debug
+backend-go/test
+backend-go/dist
+backend-go/out
+backend-go/go.sum
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node
+node_modules/
+crow tracker-new/dist
+crow tracker-new/coverage
+.env.local
+
+# IDE
+.idea/
+*.vscode/

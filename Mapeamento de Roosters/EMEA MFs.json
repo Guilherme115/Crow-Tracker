@@ -1,0 +1,788 @@
+{
+    "participant": [
+        {
+            "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+            "tournament_id": 0,
+            "name": "SK Gaming",
+            "players": [
+                {
+                    "name": "Joker🩵Ilaria",
+                    "gamerTag": "#9JCG0VY8U"
+                },
+                {
+                    "name": "SK|Ope",
+                    "gamerTag": "#9LVUC2PY"
+                },
+                {
+                    "name": "SK|Yoshi825",
+                    "gamerTag": "#CJV2PJ0R"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/SK Gaming.png"
+        },
+        {
+            "id": "ad34ee64-72ac-11f0-866d-c20410e2c299",
+            "tournament_id": 0,
+            "name": "Krono Esports",
+            "players": [
+                {
+                    "name": "KRO|Lucas",
+                    "gamerTag": "#YY09UPQ9"
+                },
+                {
+                    "name": "KRO|Ray092",
+                    "gamerTag": "#92YR22QPL"
+                },
+                {
+                    "name": "KRO|Dompe",
+                    "gamerTag": "#2208QGGGL"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/Krono Esports.png"
+        },
+        {
+            "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+            "tournament_id": 0,
+            "name": "Inner Circle",
+            "players": [
+                {
+                    "name": "IC|Mebius",
+                    "gamerTag": "#2L08U08RUQ"
+                },
+                {
+                    "name": "IC|Nob",
+                    "gamerTag": "#P2808PRC"
+                },
+                {
+                    "name": "IC|RamaZR",
+                    "gamerTag": "#J2L2C0RJ"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/Inner Circle.png"
+        },
+        {
+            "id": "ad341264-72ac-11f0-8060-c20410e2c299",
+            "tournament_id": 0,
+            "name": "NOVO Esports",
+            "players": [
+                {
+                    "name": "NOVO|Marco",
+                    "gamerTag": "#Q22ULY9JY"
+                },
+                {
+                    "name": "NOVO|Laja",
+                    "gamerTag": "#2JQU8JQ2G"
+                },
+                {
+                    "name": "NOVO|Biso",
+                    "gamerTag": "#90CUVVL2R"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/NOVO Esports.png"
+        },
+        {
+            "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+            "tournament_id": 0,
+            "name": "HMBLE",
+            "players": [
+                {
+                    "name": "HMB|Symantec",
+                    "gamerTag": "#YQUCCJ2"
+                },
+                {
+                    "name": "HMB|BosS",
+                    "gamerTag": "#V89Y2GP0"
+                },
+                {
+                    "name": "HMB|Lukii",
+                    "gamerTag": "#8V92UYCJ"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/HMBLE.png"
+        },
+        {
+            "id": "ad32c468-72ac-11f0-9d72-c20410e2c299",
+            "tournament_id": 0,
+            "name": "Papara SuperMassive",
+            "players": [
+                {
+                    "name": "SUP|Tomzy",
+                    "gamerTag": "#2YYJYPCL"
+                },
+                {
+                    "name": "SUP|Filippo",
+                    "gamerTag": "#9PQQ8GQQ"
+                },
+                {
+                    "name": "SUP|Enraged",
+                    "gamerTag": "#80PVPCC29"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/Papara SuperMassive.png"
+        },
+        {
+            "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+            "tournament_id": 0,
+            "name": "FUT Esports",
+            "players": [
+                {
+                    "name": "FUT|GeRo",
+                    "gamerTag": "#2VJCCCQGP"
+                },
+                {
+                    "name": "FUT|Nowy297",
+                    "gamerTag": "#22CL00PG0"
+                },
+                {
+                    "name": "FUT|MeOw",
+                    "gamerTag": "#90JCYPQU"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/FUT Esports.webp"
+        },
+        {
+            "id": "ad3247a4-72ac-11f0-8583-c20410e2c299",
+            "tournament_id": 0,
+            "name": "Team Heretics",
+            "players": [
+                {
+                    "name": "TH|iKaoss",
+                    "gamerTag": "#PCPRPJV"
+                },
+                {
+                    "name": "TH|Zhar",
+                    "gamerTag": "#2JLVRQ9"
+                },
+                {
+                    "name": "TH|LeNain",
+                    "gamerTag": "#20L88L2J"
+                }
+            ],
+            "img": "https://raw.githubusercontent.com/idouab/bsc-2025-raw/main/logos/Team Heretics.png"
+        }
+    ],
+    "stage": [
+        {
+            "id": 0,
+            "tournament_id": 0,
+            "name": "EMEA MFs",
+            "type": "single_elimination",
+            "number": 1,
+            "settings": {
+                "seedOrdering": [],
+                "grandFinal": "none",
+                "matchesChildCount": 5
+            }
+        }
+    ],
+    "group": [
+        {
+            "id": 0,
+            "stage_id": 0,
+            "number": 1,
+            "type": "single_bracket"
+        }
+    ],
+    "round": [
+        {
+            "id": 0,
+            "number": 1,
+            "stage_id": 0,
+            "group_id": 0
+        },
+        {
+            "id": 1,
+            "number": 2,
+            "stage_id": 0,
+            "group_id": 0
+        },
+        {
+            "id": 2,
+            "number": 3,
+            "stage_id": 0,
+            "group_id": 0
+        }
+    ],
+    "match": [
+        {
+            "id": 1,
+            "number": 1,
+            "stage_id": 0,
+            "group_id": 0,
+            "round_id": 1,
+            "child_count": 5,
+            "status": 4,
+            "opponent1": {
+                "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                "name": "SK Gaming",
+                "seed": 1,
+                "score": 3,
+                "result": "win"
+            },
+            "opponent2": {
+                "id": "ad34ee64-72ac-11f0-866d-c20410e2c299",
+                "name": "Krono Esports",
+                "seed": 8,
+                "score": 1,
+                "result": "loss"
+            },
+            "match_games": [
+                {
+                    "id": 0,
+                    "name": "match_1",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad34ee64-72ac-11f0-866d-c20410e2c299",
+                        "score": 1
+                    }
+                },
+                {
+                    "id": 1,
+                    "name": "match_2",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad34ee64-72ac-11f0-866d-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "match_3",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 1
+                    },
+                    "opponent2": {
+                        "id": "ad34ee64-72ac-11f0-866d-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 3,
+                    "name": "match_4",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad34ee64-72ac-11f0-866d-c20410e2c299",
+                        "score": 0
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "number": 2,
+            "stage_id": 0,
+            "group_id": 0,
+            "round_id": 1,
+            "child_count": 5,
+            "status": 4,
+            "opponent1": {
+                "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                "name": "Inner Circle",
+                "seed": 4,
+                "score": 3,
+                "result": "win"
+            },
+            "opponent2": {
+                "id": "ad341264-72ac-11f0-8060-c20410e2c299",
+                "name": "NOVO Esports",
+                "seed": 5,
+                "score": 0,
+                "result": "loss"
+            },
+            "match_games": [
+                {
+                    "id": 0,
+                    "name": "match_1",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad341264-72ac-11f0-8060-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 1,
+                    "name": "match_2",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad341264-72ac-11f0-8060-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "match_3",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad341264-72ac-11f0-8060-c20410e2c299",
+                        "score": 0
+                    }
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "number": 3,
+            "stage_id": 0,
+            "group_id": 0,
+            "round_id": 1,
+            "child_count": 5,
+            "status": 4,
+            "opponent1": {
+                "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                "name": "HMBLE",
+                "seed": 2,
+                "score": 3,
+                "result": "win"
+            },
+            "opponent2": {
+                "id": "ad32c468-72ac-11f0-9d72-c20410e2c299",
+                "name": "Papara SuperMassive",
+                "seed": 7,
+                "score": 1,
+                "result": "loss"
+            },
+            "match_games": [
+                {
+                    "id": 0,
+                    "name": "match_1",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 0
+                    },
+                    "opponent2": {
+                        "id": "ad32c468-72ac-11f0-9d72-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 1,
+                    "name": "match_2",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad32c468-72ac-11f0-9d72-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "match_3",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad32c468-72ac-11f0-9d72-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 3,
+                    "name": "match_4",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad32c468-72ac-11f0-9d72-c20410e2c299",
+                        "score": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "number": 4,
+            "stage_id": 0,
+            "group_id": 0,
+            "round_id": 1,
+            "child_count": 5,
+            "status": 4,
+            "opponent1": {
+                "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                "name": "FUT Esports",
+                "seed": 3,
+                "score": 3,
+                "result": "win"
+            },
+            "opponent2": {
+                "id": "ad3247a4-72ac-11f0-8583-c20410e2c299",
+                "name": "Team Heretics",
+                "seed": 6,
+                "score": 2,
+                "result": "loss"
+            },
+            "match_games": [
+                {
+                    "id": 0,
+                    "name": "match_1",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 0
+                    },
+                    "opponent2": {
+                        "id": "ad3247a4-72ac-11f0-8583-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 1,
+                    "name": "match_2",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 1
+                    },
+                    "opponent2": {
+                        "id": "ad3247a4-72ac-11f0-8583-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "match_3",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad3247a4-72ac-11f0-8583-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 3,
+                    "name": "match_4",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad3247a4-72ac-11f0-8583-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 4,
+                    "name": "match_5",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad3247a4-72ac-11f0-8583-c20410e2c299",
+                        "score": 0
+                    }
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "number": 1,
+            "stage_id": 0,
+            "group_id": 0,
+            "round_id": 2,
+            "child_count": 5,
+            "status": 4,
+            "opponent1": {
+                "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                "name": "SK Gaming",
+                "seed": 1,
+                "score": 3,
+                "result": "win"
+            },
+            "opponent2": {
+                "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                "name": "Inner Circle",
+                "seed": 4,
+                "score": 1,
+                "result": "loss"
+            },
+            "match_games": [
+                {
+                    "id": 0,
+                    "name": "match_1",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 1,
+                    "name": "match_2",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 1
+                    },
+                    "opponent2": {
+                        "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "match_3",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                        "score": 1
+                    }
+                },
+                {
+                    "id": 3,
+                    "name": "match_4",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad3051b0-72ac-11f0-b16d-c20410e2c299",
+                        "score": 0
+                    }
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "number": 2,
+            "stage_id": 0,
+            "group_id": 0,
+            "round_id": 2,
+            "child_count": 5,
+            "status": 4,
+            "opponent1": {
+                "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                "name": "HMBLE",
+                "seed": 2,
+                "score": 3,
+                "result": "win"
+            },
+            "opponent2": {
+                "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                "name": "FUT Esports",
+                "seed": 3,
+                "score": 1,
+                "result": "loss"
+            },
+            "match_games": [
+                {
+                    "id": 0,
+                    "name": "match_1",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 1,
+                    "name": "match_2",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 0
+                    },
+                    "opponent2": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "match_3",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 0
+                    }
+                },
+                {
+                    "id": 3,
+                    "name": "match_4",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    },
+                    "opponent2": {
+                        "id": "ad33a1da-72ac-11f0-bc6f-c20410e2c299",
+                        "score": 1
+                    }
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "number": 1,
+            "stage_id": 0,
+            "group_id": 0,
+            "round_id": 3,
+            "child_count": 5,
+            "status": 4,
+            "opponent1": {
+                "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                "name": "SK Gaming",
+                "seed": 1,
+                "score": 0,
+                "result": "loss"
+            },
+            "opponent2": {
+                "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                "name": "HMBLE",
+                "seed": 2,
+                "score": 3,
+                "result": "win"
+            },
+            "match_games": [
+                {
+                    "id": 0,
+                    "name": "match_1",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 0
+                    },
+                    "opponent2": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 1,
+                    "name": "match_2",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 1
+                    },
+                    "opponent2": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    }
+                },
+                {
+                    "id": 2,
+                    "name": "match_3",
+                    "gameMode": null,
+                    "mapName": null,
+                    "mapUrl": "",
+                    "opponent1": {
+                        "id": "ad347a92-72ac-11f0-90da-c20410e2c299",
+                        "score": 1
+                    },
+                    "opponent2": {
+                        "id": "ad33336c-72ac-11f0-a368-c20410e2c299",
+                        "score": 2
+                    }
+                }
+            ]
+        }
+    ]
+}
